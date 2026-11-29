@@ -1,0 +1,20 @@
+{
+  "name": "動詞マスター N2 — JLPT N2 Active Verb Mastery",
+  "short_name": "動詞 N2",
+  "description": "Aplikasi penguasaan aktif 360 kata kerja inti JLPT N2 dengan SRS 4 Tier, Mode Energi Adaptif, Review Cap, dan Cadangan Anti-Korupsi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAFAF7",
+  "theme_color": "#2B4C7E",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
